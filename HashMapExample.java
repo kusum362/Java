@@ -1,0 +1,14 @@
+import java.util.*;
+public class HashMapExample {
+    public static void main(String[] args) {
+        HashMap<Integer,String> map = new HashMap<>();
+        map.put(1,"Ravi");
+        map.put(2,"Anil");
+        map.put(3,"Kiran");
+        System.out.println("Map: " + map);
+        System.out.println("Value of key 2: " + map.get(2));
+        map.remove(3);
+        System.out.println("Contains key 1? " + map.containsKey(1));
+        System.out.println("Keys: " + map.keySet());
+    }
+}
